@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "768078432064",
+    "project_id": "mateon-a300e",
+    "storage_bucket": "mateon-a300e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:768078432064:android:968962453e95cc5dc11ca5",
+        "android_client_info": {
+          "package_name": "com.example.mateon"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDhbPBVTEDjFK96ckc7FTQQn6P-a_y8AO4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
